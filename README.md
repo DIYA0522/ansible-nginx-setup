@@ -16,6 +16,7 @@ This project contains an **Ansible playbook** and **inventory file** to install 
 ### 2. SSH into EC2
 ```bash
 ssh -i /c/Users/diya.philip/Desktop/AWS/my_first_ec2_instance/demo-key.pem ubuntu@<your-public-ip>
+``` 
 
 ### 3. Install Ansible
 sudo apt update
